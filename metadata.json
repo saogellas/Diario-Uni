@@ -1,0 +1,6 @@
+{
+  "name": "Diario Uni",
+  "description": "Un diario scolastico nativo moderno per gli studenti universitari.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

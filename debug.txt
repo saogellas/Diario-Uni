@@ -1,0 +1,261 @@
+Initialized native services in: /opt/gradle/.gradle/native
+Initialized jansi services in: /opt/gradle/.gradle/native
+The client will now receive all logging from the daemon (pid: 58). The daemon log file: /opt/gradle/.gradle/daemon/9.3.1/daemon-58.out.log
+Starting 14th build in daemon [uptime: 1 hrs 9 mins 26.556 secs, performance: 98%, GC rate: 0.00/s, heap usage: 3% of 2 GiB]
+Using 4 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=false, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=false, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Watching the file system is configured to be enabled if available
+Unable to list file systems to check whether they can be watched. Disabling watching. Reason: Could not query file systems: could not open mount file (errno 2: No such file or directory)
+File system watching is inactive
+Starting Build
+Settings evaluated using settings file '/app/applet/settings.gradle.kts'.
+Projects loaded. Root project using build file '/app/applet/build.gradle.kts'.
+Included projects: [root project 'Diario Polimi', project ':app']
+
+> Configure project :
+Evaluating root project 'Diario Polimi' using build file '/app/applet/build.gradle.kts'.
+Resolved plugin [id: 'com.android.application', version: '8.3.0', apply: false]
+Resolved plugin [id: 'org.jetbrains.kotlin.android', version: '1.9.22', apply: false]
+Resolved plugin [id: 'com.google.devtools.ksp', version: '1.9.22-1.0.17', apply: false]
+Resolved plugin [id: 'com.google.gms.google-services', version: '4.4.1', apply: false]
+
+> Configure project :app
+Evaluating project ':app' using build file '/app/applet/app/build.gradle.kts'.
+Resolved plugin [id: 'com.android.application', version: '8.3.0']
+Resolved plugin [id: 'org.jetbrains.kotlin.android', version: '1.9.22']
+Resolved plugin [id: 'org.jetbrains.kotlin.plugin.serialization', version: '1.9.22']
+Resolved plugin [id: 'com.google.devtools.ksp', version: '1.9.22-1.0.17']
+Resolved plugin [id: 'com.google.gms.google-services', version: '4.4.1']
+Using default execution profile
+Using Kotlin Gradle Plugin gradle82 variant
+All projects evaluated.
+Task path ':app:compileDebugKotlin' matched project ':app'
+Task name matched 'compileDebugKotlin'
+Selected primary task 'compileDebugKotlin' from project :app
+Tasks to be executed: [task ':app:checkKotlinGradlePluginConfigurationErrors', task ':app:preBuild', task ':app:preDebugBuild', task ':app:checkDebugAarMetadata', task ':app:generateDebugResValues', task ':app:processDebugGoogleServices', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':app:processDebugResources', task ':app:kspDebugKotlin', task ':app:compileDebugKotlin']
+Tasks that were excluded: []
+Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[#808,included builds,5,main]) started.
+:app:checkKotlinGradlePluginConfigurationErrors (Thread[#808,included builds,5,main]) started.
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+Caching disabled for task ':app:checkKotlinGradlePluginConfigurationErrors' because:
+  Build cache is disabled
+Task ':app:checkKotlinGradlePluginConfigurationErrors' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Resolve mutations for :app:preBuild (Thread[#808,included builds,5,main]) started.
+:app:preBuild (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[#809,Execution worker,5,main]) started.
+:app:preDebugBuild (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[#809,Execution worker,5,main]) started.
+:app:checkDebugAarMetadata (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:checkDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :app:generateDebugResValues (Thread[#809,Execution worker,5,main]) started.
+:app:generateDebugResValues (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':app:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :app:processDebugGoogleServices (Thread[#809,Execution worker,5,main]) started.
+:app:processDebugGoogleServices (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:processDebugGoogleServices UP-TO-DATE
+Caching disabled for task ':app:processDebugGoogleServices' because:
+  Build cache is disabled
+Skipping task ':app:processDebugGoogleServices' as it is up-to-date.
+Resolve mutations for :app:mapDebugSourceSetPaths (Thread[#809,Execution worker,5,main]) started.
+:app:mapDebugSourceSetPaths (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:mapDebugSourceSetPaths' as it is up-to-date.
+Resolve mutations for :app:generateDebugResources (Thread[#809,Execution worker,5,main]) started.
+:app:generateDebugResources (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:generateDebugResources UP-TO-DATE
+Caching disabled for task ':app:generateDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResources' as it is up-to-date.
+Resolve mutations for :app:mergeDebugResources (Thread[#809,Execution worker,5,main]) started.
+:app:mergeDebugResources (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:mergeDebugResources UP-TO-DATE
+Caching disabled for task ':app:mergeDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugResources' as it is up-to-date.
+Resolve mutations for :app:packageDebugResources (Thread[#809,Execution worker,5,main]) started.
+:app:packageDebugResources (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:packageDebugResources UP-TO-DATE
+Caching disabled for task ':app:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:packageDebugResources' as it is up-to-date.
+Resolve mutations for :app:parseDebugLocalResources (Thread[#809,Execution worker,5,main]) started.
+:app:parseDebugLocalResources (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':app:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[#809,Execution worker,5,main]) started.
+:app:createDebugCompatibleScreenManifests (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:extractDeepLinksDebug (Thread[#809,Execution worker,5,main]) started.
+:app:extractDeepLinksDebug (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':app:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+Resolve mutations for :app:processDebugMainManifest (Thread[#809,Execution worker,5,main]) started.
+:app:processDebugMainManifest (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:processDebugMainManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugMainManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugMainManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifest (Thread[#809,Execution worker,5,main]) started.
+:app:processDebugManifest (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:processDebugManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifestForPackage (Thread[#809,Execution worker,5,main]) started.
+:app:processDebugManifestForPackage (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+Custom actions are attached to task ':app:processDebugManifestForPackage'.
+Caching disabled for task ':app:processDebugManifestForPackage' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifestForPackage' as it is up-to-date.
+Resolve mutations for :app:processDebugResources (Thread[#809,Execution worker,5,main]) started.
+:app:processDebugResources (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:processDebugResources UP-TO-DATE
+Registered task dependencies: app:debugCompileClasspath
+Skipping misunderstood TO dep string: androidx.compose.material:material-icons-extended
+Skipping misunderstood TO dep string: com.google.firebase:firebase-firestore
+Starting dependency analysis
+Caching disabled for task ':app:processDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:processDebugResources' as it is up-to-date.
+Resolve mutations for :app:kspDebugKotlin (Thread[#809,Execution worker,5,main]) started.
+:app:kspDebugKotlin (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:kspDebugKotlin UP-TO-DATE
+file or directory '/app/applet/app/src/debug/kotlin', not found
+file or directory '/app/applet/app/src/debug/java', not found
+file or directory '/app/applet/app/src/main/kotlin', not found
+file or directory '/app/applet/app/src/debug/kotlin', not found
+file or directory '/app/applet/app/src/debug/java', not found
+file or directory '/app/applet/app/src/main/kotlin', not found
+Registered task dependencies: app:kotlinCompilerClasspath
+Starting dependency analysis
+Caching disabled for task ':app:kspDebugKotlin' because:
+  Build cache is disabled
+Skipping task ':app:kspDebugKotlin' as it is up-to-date.
+Resolve mutations for :app:compileDebugKotlin (Thread[#809,Execution worker,5,main]) started.
+:app:compileDebugKotlin (Thread[#809,Execution worker,5,main]) started.
+
+> Task :app:compileDebugKotlin
+Registered task dependencies: app:kotlinCompilerPluginClasspathDebug
+Starting dependency analysis
+Caching disabled for task ':app:compileDebugKotlin' because:
+  Build cache is disabled
+Task ':app:compileDebugKotlin' is not up-to-date because:
+  Input property 'javaSources' file /app/applet/app/build/generated/ksp/debug/java/com/example/data/CalendarEventDao_Impl.java has changed.
+  Input property 'sources' file /app/applet/app/src/main/java/com/example/data/CalendarEventDao.kt has changed.
+  Input property 'sources' file /app/applet/app/src/main/java/com/example/data/UniRepository.kt has changed.
+  and more...
+file or directory '/app/applet/app/src/debug/kotlin', not found
+file or directory '/app/applet/app/src/debug/kotlin', not found
+file or directory '/app/applet/app/src/debug/java', not found
+file or directory '/app/applet/app/src/debug/kotlin', not found
+file or directory '/app/applet/app/src/debug/java', not found
+file or directory '/app/applet/app/src/main/kotlin', not found
+file or directory '/app/applet/app/src/main/kotlin', not found
+file or directory '/app/applet/app/src/main/kotlin', not found
+file or directory '/app/applet/app/src/debug/java', not found
+file or directory '/app/applet/app/src/debug/kotlin', not found
+file or directory '/app/applet/app/src/debug/kotlin', not found
+file or directory '/app/applet/app/src/debug/java', not found
+file or directory '/app/applet/app/src/debug/kotlin', not found
+file or directory '/app/applet/app/src/debug/java', not found
+file or directory '/app/applet/app/src/main/kotlin', not found
+file or directory '/app/applet/app/src/main/kotlin', not found
+file or directory '/app/applet/app/src/main/kotlin', not found
+file or directory '/app/applet/app/src/debug/java', not found
+file or directory '/app/applet/app/src/debug/kotlin', not found
+file or directory '/app/applet/app/src/debug/kotlin', not found
+file or directory '/app/applet/app/src/debug/java', not found
+file or directory '/app/applet/app/src/debug/kotlin', not found
+file or directory '/app/applet/app/src/debug/java', not found
+file or directory '/app/applet/app/src/main/kotlin', not found
+file or directory '/app/applet/app/src/main/kotlin', not found
+file or directory '/app/applet/app/src/main/kotlin', not found
+file or directory '/app/applet/app/src/debug/java', not found
+file or directory '/app/applet/app/src/debug/kotlin', not found
+file or directory '/app/applet/app/src/debug/kotlin', not found
+file or directory '/app/applet/app/src/debug/java', not found
+file or directory '/app/applet/app/src/debug/kotlin', not found
+file or directory '/app/applet/app/src/debug/java', not found
+file or directory '/app/applet/app/src/main/kotlin', not found
+file or directory '/app/applet/app/src/main/kotlin', not found
+file or directory '/app/applet/app/src/main/kotlin', not found
+file or directory '/app/applet/app/src/debug/java', not found
+Kotlin source files: /app/applet/app/src/main/java/com/example/ui/CalendarScreen.kt, /app/applet/app/src/main/java/com/example/ui/LoginScreen.kt, /app/applet/app/src/main/java/com/example/ui/theme/Theme.kt, /app/applet/app/src/main/java/com/example/ui/StudyPlanScreen.kt, /app/applet/app/src/main/java/com/example/ui/SettingsScreen.kt, /app/applet/app/src/main/java/com/example/ui/LibrettoScreen.kt, /app/applet/app/src/main/java/com/example/ui/MainViewModel.kt, /app/applet/app/src/main/java/com/example/ui/ExamScreen.kt, /app/applet/app/src/main/java/com/example/ui/ProgressScreen.kt, /app/applet/app/src/main/java/com/example/data/StudyPlanItem.kt, /app/applet/app/src/main/java/com/example/data/UniversityProfile.kt, /app/applet/app/src/main/java/com/example/data/CourseDao.kt, /app/applet/app/src/main/java/com/example/data/ExamDao.kt, /app/applet/app/src/main/java/com/example/data/ExternalCalendarSync.kt, /app/applet/app/src/main/java/com/example/data/Course.kt, /app/applet/app/src/main/java/com/example/data/CloudSyncManager.kt, /app/applet/app/src/main/java/com/example/data/UniversityProfileDao.kt, /app/applet/app/src/main/java/com/example/data/ExternalGoogleCalendarSync.kt, /app/applet/app/src/main/java/com/example/data/StudyPlanItemDao.kt, /app/applet/app/src/main/java/com/example/data/AppDatabase.kt, /app/applet/app/src/main/java/com/example/data/StudyPlanTemplate.kt, /app/applet/app/src/main/java/com/example/data/BackupData.kt, /app/applet/app/src/main/java/com/example/data/CalendarEventDao.kt, /app/applet/app/src/main/java/com/example/data/CloudSyncWorker.kt, /app/applet/app/src/main/java/com/example/data/Exam.kt, /app/applet/app/src/main/java/com/example/data/CalendarEvent.kt, /app/applet/app/src/main/java/com/example/data/UniRepository.kt, /app/applet/app/src/main/java/com/example/notifications/BootReceiver.kt, /app/applet/app/src/main/java/com/example/notifications/ReminderManager.kt, /app/applet/app/src/main/java/com/example/notifications/ReminderReceiver.kt, /app/applet/app/src/main/java/com/example/auth/AuthManager.kt, /app/applet/app/src/main/java/com/example/MainActivity.kt
+Java source files: /app/applet/app/build/generated/ksp/debug/java/com/example/data/CourseDao_Impl.java, /app/applet/app/build/generated/ksp/debug/java/com/example/data/ExamDao_Impl.java, /app/applet/app/build/generated/ksp/debug/java/com/example/data/CalendarEventDao_Impl.java, /app/applet/app/build/generated/ksp/debug/java/com/example/data/UniversityProfileDao_Impl.java, /app/applet/app/build/generated/ksp/debug/java/com/example/data/StudyPlanItemDao_Impl.java, /app/applet/app/build/generated/ksp/debug/java/com/example/data/AppDatabase_Impl.java
+Script source files: 
+Script file extensions: 
+Using Kotlin/JVM incremental compilation
+[KOTLIN] Kotlin compilation 'jdkHome' argument: null
+i: found daemon on port 17304 (3902397 ms old), trying to connect
+i: connected to the daemon
+Options for KOTLIN DAEMON: IncrementalCompilationOptions(super=CompilationOptions(compilerMode=INCREMENTAL_COMPILER, targetPlatform=JVM, reportCategories=[0, 3], reportSeverity=2, requestedCompilationResults=[0], kotlinScriptExtensions=[]), areFileChangesKnown=true, modifiedFiles=[/app/applet/app/src/main/java/com/example/data/CalendarEventDao.kt, /app/applet/app/src/main/java/com/example/data/UniRepository.kt, /app/applet/app/src/main/java/com/example/ui/ExamScreen.kt, /app/applet/app/src/main/java/com/example/ui/LibrettoScreen.kt, /app/applet/app/src/main/java/com/example/ui/LoginScreen.kt, /app/applet/app/src/main/java/com/example/ui/MainViewModel.kt, /app/applet/app/src/main/java/com/example/ui/SettingsScreen.kt, /app/applet/app/build/generated/ksp/debug/java/com/example/data/CalendarEventDao_Impl.java], deletedFiles=[], classpathChanges=NoChanges, workingDir=/app/applet/app/build/kotlin/compileDebugKotlin/cacheable, multiModuleICSettings=MultiModuleICSettings(buildHistoryFile=/app/applet/app/build/kotlin/compileDebugKotlin/local-state/build-history.bin, useModuleDetection=true), usePreciseJavaTracking=true, outputFiles=[/app/applet/app/build/tmp/kotlin-classes/debug, /app/applet/app/build/kotlin/compileDebugKotlin/cacheable, /app/applet/app/build/kotlin/compileDebugKotlin/local-state])
+e: file:///app/applet/app/src/main/java/com/example/ui/ExamScreen.kt:111:5 This material API is experimental and is likely to change or to be removed in the future.
+Restoring task outputs to pre-compilation state
+
+> Task :app:compileDebugKotlin FAILED
+
+[Incubating] Problems report is available at: file:///app/applet/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 8s
+17 actionable tasks: 2 executed, 15 up-to-date

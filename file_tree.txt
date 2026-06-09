@@ -1,0 +1,21 @@
+/app/applet
+├── app
+|  ├── build.gradle.kts
+|  ├── google-services.json
+|  ├── proguard-rules.pro
+|  └── src
+|     └── main
+|        ├── AndroidManifest.xml
+|        ├── java
+|        └── res
+├── build.gradle.kts
+├── debug.keystore
+├── debug.keystore.base64
+├── gradle
+|  └── libs.versions.toml
+├── gradle.properties
+├── metadata.json
+└── settings.gradle.kts
+
+directory: 6 file: 11
+

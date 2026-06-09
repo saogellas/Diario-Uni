@@ -1,0 +1,8 @@
+/app/google-services.json
+/.env
+/local.properties
+.gradle/
+build/
+app/build/
+debug.keystore
+debug.keystore.base64
